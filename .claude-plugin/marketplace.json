@@ -11,7 +11,7 @@
     {
       "name": "yubi",
       "source": "./plugins/yubi",
-      "description": "Let Claude use your Mac through Yubi: read the window in front, click, type, scroll, open apps and pages, merge PDFs. Every risky press waits for your yes.",
+      "description": "Let Claude use your Mac through Yubi: read the window in front, click, type, scroll, open apps and pages, merge PDFs. Every click, typing action, Return/Enter/Space/Delete, and web address waits for your yes.",
       "category": "productivity",
       "homepage": "https://yubichan.ai/en/claude/"
     }
