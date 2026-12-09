@@ -1,7 +1,7 @@
 {
   "name": "yubi",
-  "version": "0.9.0",
-  "description": "Let Claude use your Mac through Yubi: read the window in front, click, type, scroll, open apps and pages, merge PDFs. Every risky press waits for your yes on Yubi's card. Needs the free Yubi app for macOS 26.",
+  "version": "0.9.3",
+  "description": "Let Claude use your Mac through Yubi: read the window in front, click, type, scroll, open apps and pages, merge PDFs. Every click, typing action, Return/Enter/Space/Delete, and web address waits for your yes on Yubi's card. Needs the free Yubi app for macOS 26.",
   "author": {
     "name": "Carlos Lastres",
     "url": "https://yubichan.ai"
